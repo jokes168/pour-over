@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jokes168.github.io/pour-over/sitemap.xml
